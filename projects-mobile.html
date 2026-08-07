@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Digital Excellence Portfolio | Mohammad Imtisaal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&family=JetBrains+Mono:wght@500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@100..900&family=Manrope:wght@100..900&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed": "#1a1c1c",
+                    "tertiary-fixed": "#e2e2e2",
+                    "inverse-on-surface": "#313030",
+                    "on-tertiary-container": "#636565",
+                    "surface-variant": "#353434",
+                    "outline": "#8e9192",
+                    "on-surface": "#e5e2e1",
+                    "on-surface-variant": "#c4c7c8",
+                    "inverse-primary": "#5d5f5f",
+                    "on-primary-container": "#636565",
+                    "inverse-surface": "#e5e2e1",
+                    "surface-glass": "rgba(255, 255, 255, 0.03)",
+                    "surface-card": "#0F0F11",
+                    "primary-container": "#e2e2e2",
+                    "primary-fixed": "#e2e2e2",
+                    "border-subtle": "rgba(255, 255, 255, 0.08)",
+                    "tertiary": "#ffffff",
+                    "tertiary-container": "#e2e2e2",
+                    "surface-tint": "#c6c6c7",
+                    "surface": "#141313",
+                    "secondary-fixed-dim": "#c6c6cf",
+                    "on-background": "#e5e2e1",
+                    "on-primary-fixed-variant": "#454747",
+                    "error": "#ffb4ab",
+                    "surface-container": "#201f1f",
+                    "on-tertiary": "#2f3131",
+                    "on-secondary-fixed-variant": "#45464e",
+                    "surface-dim": "#141313",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-low": "#1c1b1b",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-bright": "#3a3939",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary-container": "#45464e",
+                    "outline-variant": "#444748",
+                    "background": "#141313",
+                    "on-secondary-container": "#b4b4bd",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-error-container": "#ffdad6",
+                    "surface-container-highest": "#353434",
+                    "secondary": "#c6c6cf",
+                    "on-error": "#690005",
+                    "primary": "#ffffff",
+                    "on-secondary-fixed": "#1a1b22",
+                    "on-secondary": "#2f3037",
+                    "secondary-fixed": "#e2e1eb",
+                    "accent-blue": "#3B82F6",
+                    "error-container": "#93000a",
+                    "on-primary": "#2f3131"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "section-gap": "120px",
+                    "container-max": "1280px",
+                    "component-padding": "32px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Manrope"],
+                    "headline-lg-mobile": ["Manrope"],
+                    "body-md": ["Inter"],
+                    "label-sm": ["JetBrains Mono"],
+                    "display-xl": ["Manrope"],
+                    "body-lg": ["Inter"],
+                    "headline-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-track { background: #000000; }
+        ::-webkit-scrollbar-thumb { background: #333333; border-radius: 10px; }
+        .glass-header {
+            background: rgba(20, 19, 19, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-lg border-b border-border-subtle dark:border-border-subtle">
+<div class="flex items-center justify-between px-margin-mobile h-16 w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary dark:text-primary">terminal</span>
+<span class="font-headline-md text-headline-md font-bold tracking-tighter text-primary dark:text-primary">AXON.AI</span>
+</div>
+<button class="active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-primary dark:text-primary">account_circle</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-margin-mobile max-w-container-max mx-auto">
+<!-- Hero Header -->
+<section class="mb-10">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-primary mb-2">Digital Excellence Portfolio</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md opacity-80">
+                Curated technical showcases by Mohammad Imtisaal, focusing on high-fidelity AI engineering and data science architectural solutions.
+            </p>
+</section>
+<!-- Filters (Scrollable on Mobile) -->
+<nav class="flex gap-3 overflow-x-auto pb-6 no-scrollbar -mx-margin-mobile px-margin-mobile">
+<button class="flex-shrink-0 px-5 py-2 rounded-full bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-widest transition-all">All</button>
+<button class="flex-shrink-0 px-5 py-2 rounded-full border border-border-subtle text-on-surface-variant font-label-sm text-label-sm uppercase tracking-widest hover:border-primary transition-all">AI/ML</button>
+<button class="flex-shrink-0 px-5 py-2 rounded-full border border-border-subtle text-on-surface-variant font-label-sm text-label-sm uppercase tracking-widest hover:border-primary transition-all">Data Science</button>
+<button class="flex-shrink-0 px-5 py-2 rounded-full border border-border-subtle text-on-surface-variant font-label-sm text-label-sm uppercase tracking-widest hover:border-primary transition-all">Deep Learning</button>
+</nav>
+<!-- Project Grid (Stacked for Mobile) -->
+<div class="space-y-6">
+<!-- Project Card 1 -->
+<article class="bg-surface-card border border-border-subtle rounded-xl overflow-hidden group hover:border-opacity-20 transition-all duration-300">
+<div class="h-48 w-full overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A dark, high-contrast visualization of glowing orange and white price charts representing Bitcoin market volatility. The scene features abstract digital data streams and cryptographic symbols flowing through a deep black void, illuminated by sharp technical lighting. The aesthetic is sophisticated, technical, and premium, suggesting professional financial analysis." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP6GOUH2MEbRsvyklrFyf_7v38GqQH8SgSW5SeD9aoQ2aOt6fy9mFFkyaclaHEyGeopmhTmckZpQS2BLVVlcreElXCfOuHHIcB8XtKYipNZLZCxpU5OmD8g_U_UyGCZky_1Zdla_6bBvjP2qB0S9JK3vGxQwrHIj6erKOHcIRfXb3KLck3m4flCnqTJW8OnaZDmqX0YpoJ9EWezT3JbkMMIn-WubbaGUVmFCG46zw9Hoc9FOfQ9XDq"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-card to-transparent opacity-60"></div>
+</div>
+<div class="p-6">
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-accent-blue/10 text-accent-blue px-3 py-1 rounded-full border border-accent-blue/20">Time-Series</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-accent-blue/10 text-accent-blue px-3 py-1 rounded-full border border-accent-blue/20">LSTM</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Bitcoin Prediction Model</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">
+                        Advanced predictive engine utilizing Long Short-Term Memory (LSTM) networks to analyze market sentiment and historical volatility for high-accuracy price forecasting.
+                    </p>
+<button class="w-full py-3 border border-primary/20 text-primary font-label-sm text-label-sm uppercase tracking-widest rounded hover:bg-primary hover:text-background transition-all active:scale-[0.98]">
+                        View Details
+                    </button>
+</div>
+</article>
+<!-- Project Card 2 -->
+<article class="bg-surface-card border border-border-subtle rounded-xl overflow-hidden group hover:border-opacity-20 transition-all duration-300">
+<div class="h-48 w-full overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A minimalist digital artwork showing a fragmented newspaper floating in a dark digital space. Shards of text and data glow with a cold blue light, representing the dissection of misinformation. High-contrast monochromatic lighting emphasizes a sense of forensic digital analysis. The background is pure black with subtle atmospheric grain." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuaFNhb5y2qLLa3G6Fl1CN6XHzRJflKuBRHD02ZiDSEFodcS5t_kNqCXuLG_fD5AJf3Ux3RD4CA--8jTHy_UPpgnFxgerEjfk0aAY0PR4Hu8FRluOxjsMMwqcq0vakji5WzEikQ7wztdmGcR0Lmugpur9zM-nyDtko8r4mZZpTTVLkO3Hj9IhsltChj8WEld5P6SAB8vxp8h3CDbCUiMZOZFUzpR5_SWKTdwvL5eL2vO0iC3S_ZLC_"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-card to-transparent opacity-60"></div>
+</div>
+<div class="p-6">
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-accent-blue/10 text-accent-blue px-3 py-1 rounded-full border border-accent-blue/20">NLP</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-accent-blue/10 text-accent-blue px-3 py-1 rounded-full border border-accent-blue/20">Classification</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Fake News Detection System</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">
+                        Natural Language Processing pipeline designed to classify textual misinformation using linguistic features and neural semantic analysis across multiple news sources.
+                    </p>
+<button class="w-full py-3 border border-primary/20 text-primary font-label-sm text-label-sm uppercase tracking-widest rounded hover:bg-primary hover:text-background transition-all active:scale-[0.98]">
+                        View Details
+                    </button>
+</div>
+</article>
+<!-- Project Card 3 -->
+<article class="bg-surface-card border border-border-subtle rounded-xl overflow-hidden group hover:border-opacity-20 transition-all duration-300">
+<div class="h-48 w-full overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A stylized technical visualization of a human face composed of fine geometric light meshes and digital pixels. A scanning laser beam moves horizontally across the face, highlighting anomalies in cold cyan light. The aesthetic is futuristic and clinical, set against a dark, low-key background that emphasizes cybersecurity and digital authenticity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqVzotyn7NBiQYp6eg8gHC2Ggq--CG2tLkaNqE2kNtuWHc-KyurXi_MFU3R03vrv-bC3O290FqleHcC8WxAJGNKEnDc-zDfXTy8dJRoZ0qSV5dUrE18_5tsdeChcxWfnaED-PQeTpDZzHxviXpuLGhbztqK4TDZj1hkk9IgvFiJHQXzkMNkevOZEO0-C3RL7owiWtFQItPiuDutVZjyz7nstuJxBkQTR29qX260ah3UD4-LsO-5BP_"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-card to-transparent opacity-60"></div>
+</div>
+<div class="p-6">
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-accent-blue/10 text-accent-blue px-3 py-1 rounded-full border border-accent-blue/20">Computer Vision</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-accent-blue/10 text-accent-blue px-3 py-1 rounded-full border border-accent-blue/20">CNN</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Deep Fake Detection</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">
+                        State-of-the-art forensic analysis tool identifying frame-level anomalies in synthesized videos using multi-attentional convolutional neural networks.
+                    </p>
+<button class="w-full py-3 border border-primary/20 text-primary font-label-sm text-label-sm uppercase tracking-widest rounded hover:bg-primary hover:text-background transition-all active:scale-[0.98]">
+                        View Details
+                    </button>
+</div>
+</article>
+<!-- Project Card 4 -->
+<article class="bg-surface-card border border-border-subtle rounded-xl overflow-hidden group hover:border-opacity-20 transition-all duration-300">
+<div class="h-48 w-full overflow-hidden relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="An abstract, high-key digital representation of silhouettes of domestic animals rendered in sharp architectural lines and glowing white wireframes. The composition is clean and minimalist, using a deep monochromatic palette with subtle lens flares. The lighting is focused and dramatic, highlighting the structural geometry of the subjects against a pitch-black background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCbq14jXd8fxvl0EG0bwDxPzcIp_lmH0CCYdABwm_KYd07YqKWgn969R02J0GiVOFo8oU_1eJPicss8NNrlU8p6X8zX5b9AJfciJqZv2XU1B5Ba35U3UhkJk2eo1xoNhW2qurQDVDoL3_9N0R4jykg3yzzs7WAiqpE1-w-GGIK1LBkcHtd9IXe2Vm2f5SUm9Xrj7_v7RKbcRaxrDsRo45kGFWQV5fZU-u1mhTS0YKHfImVa7us9rhC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-card to-transparent opacity-60"></div>
+</div>
+<div class="p-6">
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-accent-blue/10 text-accent-blue px-3 py-1 rounded-full border border-accent-blue/20">PyTorch</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest bg-accent-blue/10 text-accent-blue px-3 py-1 rounded-full border border-accent-blue/20">Education</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Cats & Dogs Classifier</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-3">
+                        A robust binary classification model built with transfer learning on ResNet architecture, achieving 98%+ accuracy on high-variance dataset challenges.
+                    </p>
+<button class="w-full py-3 border border-primary/20 text-primary font-label-sm text-label-sm uppercase tracking-widest rounded hover:bg-primary hover:text-background transition-all active:scale-[0.98]">
+                        View Details
+                    </button>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full h-20 flex justify-around items-center px-4 pb-safe bg-surface-card/90 dark:bg-surface-card/90 backdrop-blur-xl border-t border-border-subtle dark:border-border-subtle shadow-[0_-10px_30px_rgba(0,0,0,0.5)] z-50 rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant opacity-60 hover:opacity-100 transition-opacity active:scale-90" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary bg-surface-glass rounded-xl px-3 py-1 active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest mt-1">Projects</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant opacity-60 hover:opacity-100 transition-opacity active:scale-90" href="#">
+<span class="material-symbols-outlined">fingerprint</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest mt-1">About</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant opacity-60 hover:opacity-100 transition-opacity active:scale-90" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest mt-1">Contact</span>
+</a>
+</nav>
+<script>
+        // Micro-interaction for filter buttons
+        const filterButtons = document.querySelectorAll('nav[class*="overflow-x-auto"] button');
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('bg-primary', 'text-on-primary');
+                    b.classList.add('border', 'border-border-subtle', 'text-on-surface-variant');
+                });
+                btn.classList.add('bg-primary', 'text-on-primary');
+                btn.classList.remove('border', 'border-border-subtle', 'text-on-surface-variant');
+            });
+        });
+
+        // Simple Parallax Effect on Scroll for Project Images
+        window.addEventListener('scroll', () => {
+            const images = document.querySelectorAll('img');
+            images.forEach(img => {
+                const speed = 0.05;
+                const rect = img.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    img.style.transform = `translateY(${(rect.top - window.innerHeight / 2) * speed}px)`;
+                }
+            });
+        });
+    </script>
+</body></html>

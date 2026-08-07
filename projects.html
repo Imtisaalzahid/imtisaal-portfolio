@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Projects | Mohammad Imtisaal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#141313",
+                        "outline": "#8e9192",
+                        "inverse-on-surface": "#313030",
+                        "inverse-primary": "#5d5f5f",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary": "#2f3131",
+                        "primary-container": "#e2e2e2",
+                        "surface-tint": "#c6c6c7",
+                        "on-secondary-container": "#b4b4bd",
+                        "accent-blue": "#3B82F6",
+                        "tertiary-container": "#e2e2e2",
+                        "secondary-fixed-dim": "#c6c6cf",
+                        "surface-container": "#201f1f",
+                        "primary-fixed-dim": "#c6c6c7",
+                        "inverse-surface": "#e5e2e1",
+                        "secondary": "#c6c6cf",
+                        "border-subtle": "rgba(255, 255, 255, 0.08)",
+                        "on-secondary-fixed-variant": "#45464e",
+                        "surface-dim": "#141313",
+                        "on-secondary": "#2f3037",
+                        "surface-container-highest": "#353434",
+                        "tertiary": "#ffffff",
+                        "surface-glass": "rgba(255, 255, 255, 0.03)",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "secondary-container": "#45464e",
+                        "surface-card": "#0F0F11",
+                        "background": "#141313",
+                        "on-tertiary-container": "#636565",
+                        "on-background": "#e5e2e1",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-error-container": "#ffdad6",
+                        "surface-variant": "#353434",
+                        "on-surface-variant": "#c4c7c8",
+                        "surface-container-high": "#2a2a2a",
+                        "on-primary-container": "#636565",
+                        "on-error": "#690005",
+                        "outline-variant": "#444748",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#e2e2e2",
+                        "secondary-fixed": "#e2e1eb",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#1a1b22",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-primary-fixed": "#1a1c1c",
+                        "primary-fixed": "#e2e2e2",
+                        "on-primary": "#2f3131",
+                        "primary": "#ffffff",
+                        "on-primary-fixed-variant": "#454747"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "component-padding": "32px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "section-gap": "120px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Manrope"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Manrope"],
+                        "display-xl": ["Manrope"],
+                        "headline-lg-mobile": ["Manrope"],
+                        "label-sm": ["JetBrains Mono"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "display-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #e5e2e1;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(15, 15, 17, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+            transform: translateY(-4px);
+        }
+        .filter-chip {
+            transition: all 0.2s ease;
+        }
+        .filter-chip.active {
+            background-color: white;
+            color: black;
+        }
+        .project-image-gradient {
+            background: linear-gradient(180deg, rgba(15, 15, 17, 0) 0%, rgba(15, 15, 17, 0.9) 100%);
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-4 left-1/2 -translate-x-1/2 w-[95%] z-50 flex justify-between items-center px-6 py-3 bg-surface-glass backdrop-blur-md border border-border-subtle shadow-xl rounded-full max-w-[1200px] mx-auto">
+<div class="text-body-lg font-headline-lg font-bold text-primary tracking-tighter">
+            Mohammad Imtisaal
+        </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Home</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-sm text-label-sm" href="#">Projects</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm" href="#">Contact</a>
+</div>
+<button class="bg-primary text-background px-6 py-2 rounded-full font-label-sm text-label-sm font-bold hover:bg-surface-container-highest hover:text-primary transition-all duration-300 active:scale-95">
+            Let's Connect
+        </button>
+</nav>
+<!-- Hero Section / Title -->
+<section class="pt-40 pb-20 px-6 max-w-container-max mx-auto text-center relative overflow-hidden">
+
+<h1 class="font-display-xl text-display-xl mb-6 relative z-10">Digital Excellence<br/>Portfolio</h1>
+<p class="text-on-surface-variant max-w-2xl mx-auto font-body-lg text-body-lg mb-12 relative z-10">
+            A comprehensive showcase of technical solutions across AI, Machine Learning, and Full-Stack Development, engineered with obsessive quality.
+        </p>
+<!-- Filters -->
+<div class="flex flex-wrap justify-center gap-4 relative z-10 mb-20" id="filter-container">
+<button class="filter-chip active px-6 py-2 rounded-full border border-border-subtle font-label-sm text-label-sm uppercase tracking-wider" onclick="filterProjects('all')">All Work</button>
+<button class="filter-chip px-6 py-2 rounded-full border border-border-subtle font-label-sm text-label-sm uppercase tracking-wider hover:border-primary" onclick="filterProjects('ai-ml')">AI / ML</button>
+<button class="filter-chip px-6 py-2 rounded-full border border-border-subtle font-label-sm text-label-sm uppercase tracking-wider hover:border-primary" onclick="filterProjects('data-science')">Data Science</button>
+<button class="filter-chip px-6 py-2 rounded-full border border-border-subtle font-label-sm text-label-sm uppercase tracking-wider hover:border-primary" onclick="filterProjects('web-dev')">Web Dev</button>
+<button class="filter-chip px-6 py-2 rounded-full border border-border-subtle font-label-sm text-label-sm uppercase tracking-wider hover:border-primary" onclick="filterProjects('deep-learning')">Deep Learning</button>
+</div>
+</section>
+<!-- Projects Grid -->
+<section class="pb-section-gap px-6 max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter" id="projects-grid">
+<!-- Project 1: Bitcoin Prediction -->
+<div class="project-card glass-card rounded-xl overflow-hidden flex flex-col" data-category="ai-ml data-science">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="A sophisticated data visualization dashboard showing Bitcoin price charts with technical indicators like moving averages and RSI. The style is dark-themed with vibrant green and red glowing lines, set against a background of abstract financial data streams in a high-tech trading room atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcaQxNdkG_3JNUyJTYgp4QUPi5vc9B3I8lFzqCOEC8aHmwOLEm5vvxjtJusHccNtIEsLtBNySffJWATh42zJqtxQs80i_YRvBd2JVOLx8BkAf5uyXiCa4lVAm00g-CdolPmDTiBp0B1puynTTgm30xH-d2cQ260DL7rxbB0YKMNC-2dVM4P1If3n3uFljVsNtoMIQeYDDar0h7zewyKr1gwOfAcVF0STabLhxIRz3sWAFHLATT0R1s"/>
+<div class="absolute inset-0 project-image-gradient"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">AI/ML</span>
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">PREDICTIVE</span>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md mb-4">Bitcoin Prediction Model</h3>
+<p class="text-on-surface-variant text-body-md font-body-md mb-6 leading-relaxed">
+                        Developed a predictive model using Python and financial APIs. Leveraged Yahoo Finance data to visualize trends and forecast market movements using advanced ML algorithms.
+                    </p>
+<div class="flex flex-wrap gap-3 mb-8">
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">PYTHON</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">TENSORFLOW</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">MATPLOTLIB</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary group" href="#">
+                        VIEW CASE STUDY
+                        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project 2: Fake News Detection -->
+<div class="project-card glass-card rounded-xl overflow-hidden flex flex-col" data-category="ai-ml deep-learning">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="A conceptual digital art piece representing news verification. A microscopic view of digital data packets being scanned by a glowing blue laser beam. The aesthetic is clean, technological, and monochromatic with deep black shadows and bright neon cyan highlights, symbolizing clarity and truth in information." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYW4sfp5trdm8FrlL5uZWE6u1nC92AHzo_7LydQtIYUdL3XL1W5ozSNV6zVJFegZ46QUWyTNGQbE2sduaBTdssgCF_krVDC8PvrnXa6KPyglMrqLsf6IWizZ-qnImGhZe3tnbRjNNgDTOCvSKPu23ytve7ye6IlUgPQHgRSij0aQ_TDslVcPsrvQn9NtBnkLBqRCTONViD_HhgMh_uM3Ryv73fnWFhSsoJYKZ3GSuSrlv1tZJaRaEm"/>
+<div class="absolute inset-0 project-image-gradient"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">NLP</span>
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">ANN</span>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md mb-4">Fake News Detection System</h3>
+<p class="text-on-surface-variant text-body-md font-body-md mb-6 leading-relaxed">
+                        An Artificial Neural Network (ANN) model utilizing TF-IDF vectorization for text processing. Engineered for high-accuracy classification of misinformation in digital media.
+                    </p>
+<div class="flex flex-wrap gap-3 mb-8">
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">KERAS</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">NLP</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">TF-IDF</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary group" href="#">
+                        EXPLORE REPOSITORY
+                        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project 3: Deep Fake Detection -->
+<div class="project-card glass-card rounded-xl overflow-hidden flex flex-col" data-category="ai-ml deep-learning">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="A detailed view of a human face partially obscured by a wireframe mesh grid of 3D facial recognition points. The lighting is cinematic and dark, with subtle glimmers on the digital nodes. This visual captures the technical complexity of identifying manipulated media through deep learning computer vision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs9sB8EdnoVBExvoZ1c76JuYc3-kzkld1j8_IG9No8nSKeNF5mm0Obsgi9F3fOfclLAq5gL7NsJ4mNWOVeHpkhhKK21E__SlQUX6GFyECRodJk_OhWwEG07hdG5LV44VUM4UcCHGvkvKSlv2QoTO7DPyuEqdjGquV7Q-Sa8mQ8owYCBXYjXPl5Su8DnNnApFqffPBteeUkA1hUWynYJNkVkHXRETPg2Y1_xTvCnKAP6J9-BvVsqUvt"/>
+<div class="absolute inset-0 project-image-gradient"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">CV</span>
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">CNN</span>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md mb-4">Deep Fake Detection</h3>
+<p class="text-on-surface-variant text-body-md font-body-md mb-6 leading-relaxed">
+                        Advanced deep learning system utilizing CNNs to detect manipulated media. Features real-time processing capabilities for high-precision content verification.
+                    </p>
+<div class="flex flex-wrap gap-3 mb-8">
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">OPENCV</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">CNN</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">DEEP LEARNING</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary group" href="#">
+                        VIEW SYSTEM SPECS
+                        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project 4: Cats and Dogs Classifier -->
+<div class="project-card glass-card rounded-xl overflow-hidden flex flex-col" data-category="ai-ml deep-learning">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="A professional studio photograph of a cat and a dog side-by-side, processed through a futuristic digital filter. Overlayed with scanning lines and classification probability floating numbers in a sleek typography style. The background is a gradient of deep charcoal to midnight blue, echoing a premium technological lab environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGIt8gO5hfxAZEWfdJNOelkHqy9h1fxdl-dODjkZu3hS2RxabnQKZPJ0FyC9W9v0fkrafUHhiJ_7YdlxhDfOgrEB46OLzAdMkelZAoFiLjCGKcW1YD4QLCBUI5uvdXS7wh_aaPCHfcrBOqC9Su2Ukne8lBT3H_rZFmVzccgpzOdoZ2XXzSPu-a064IkQQmdoKe78_rdFnRNAiNkVhDUTGP24X7JwtlrcGPwYTG3cEFsxv5QePGot8v"/>
+<div class="absolute inset-0 project-image-gradient"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">CV</span>
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">VGG16</span>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md mb-4">Cats &amp; Dogs Classifier</h3>
+<p class="text-on-surface-variant text-body-md font-body-md mb-6 leading-relaxed">
+                        Implemented image classification using MobileNet V2 and VGG16. Optimized for high precision through transfer learning techniques on diverse datasets.
+                    </p>
+<div class="flex flex-wrap gap-3 mb-8">
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">MOBILENET</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">TENSORFLOW</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">VGG16</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary group" href="#">
+                        PROJECT DETAILS
+                        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project 5: Business Chatbot -->
+<div class="project-card glass-card rounded-xl overflow-hidden flex flex-col" data-category="web-dev ai-ml">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="A sleek minimalist smartphone screen showing a professional chat interface with elegant message bubbles. The UI design is corporate and refined, with a focus on typography. The atmosphere is professional and service-oriented, with soft ambient white lighting reflecting on glass surfaces." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHlR9ncygknQslnEbE2UIVzmeebFX2ebN-HdrnBOnm60FOv89cBtWJMHQkTPd7f68dch082GDeCUImj1UaSGGMwumYfHg13k9vb5ZVpd_xGdAAnUhTXrSxVTznt49I5uEo9KMxDvVWvSMIlRM9gEgar70KFdIcRvrhmscJ24xLsHP5Kvk9axM2S2hT3uSA3f62PGEU5foyl6wr9cTEAolksUZ8yYNbmAV3O-C3NChUodGP3yKD7aT5"/>
+<div class="absolute inset-0 project-image-gradient"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">WEB</span>
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">NLP</span>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md mb-4">Business Intelligence Chatbot</h3>
+<p class="text-on-surface-variant text-body-md font-body-md mb-6 leading-relaxed">
+                        Intelligent agent powered by NLP, integrated into business workflows to automate customer support and handle complex queries with context-aware logic.
+                    </p>
+<div class="flex flex-wrap gap-3 mb-8">
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">REACT</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">PYTHON</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">REST API</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary group" href="#">
+                        LIVE DEMO
+                        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project 6: Reinforcement Learning -->
+<div class="project-card glass-card rounded-xl overflow-hidden flex flex-col" data-category="ai-ml deep-learning">
+<div class="relative h-64 w-full">
+<img class="w-full h-full object-cover" data-alt="An abstract visualization of a neural network learning path. Glowing pathways of light connecting intricate nodes in a three-dimensional dark space. The aesthetic is inspired by high-end scientific simulations, using a palette of electric blue and deep violet to convey the intelligence of reinforcement learning agents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKr8yRard2XWSA8pamyxl2j6SMWEpugMwX4hTvvHHw5zWyQqhBOfGDU6m3xysOqKyeu2bXfSYvorpTFb_ta9t-6k6CNpcjIsoSfVO9jnL5KFehpG3iR6K3Eitwlcndyu79X-dFuaXJdGBlX_YxWpD0kIzNtfVv-TICV169KDyQd6sWBBlRrebVt4rdUl74LcR-UmviJdEnrEXc5iQFC_X1SYKDUr8_cEuD86fPFo3MpYSs3HFetXEP"/>
+<div class="absolute inset-0 project-image-gradient"></div>
+<div class="absolute bottom-4 left-6 flex gap-2">
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">RL</span>
+<span class="bg-accent-blue/10 text-accent-blue border border-accent-blue/30 px-3 py-1 rounded-full text-label-sm font-label-sm">AGENTS</span>
+</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md mb-4">Reinforcement Learning Agents</h3>
+<p class="text-on-surface-variant text-body-md font-body-md mb-6 leading-relaxed">
+                        Developed intelligent agents using Q-learning algorithms. Optimized behavior through interaction-based reward systems for complex decision environments.
+                    </p>
+<div class="flex flex-wrap gap-3 mb-8">
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">NUMPY</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">Q-LEARNING</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant bg-surface-container-highest px-3 py-1 rounded">PYTHON</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary group" href="#">
+                        VIEW CODEBASE
+                        <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface border-t border-border-subtle py-section-gap px-component-padding max-w-container-max mx-auto flex flex-col md:flex-row justify-between gap-gutter">
+<div class="max-w-md">
+<h2 class="text-headline-md font-headline-md text-primary mb-4">Mohammad Imtisaal</h2>
+<p class="text-on-surface-variant text-body-md font-body-md mb-8">
+                Engineering the future of digital and physical spaces through atmospheric precision and digital excellence.
+            </p>
+<p class="text-label-sm font-label-sm text-on-surface-variant">© 2024 Mohammad Imtisaal. Engineered for Excellence.</p>
+</div>
+<div class="grid grid-cols-2 gap-12">
+<div class="flex flex-col gap-4">
+<span class="text-primary font-bold text-label-sm uppercase tracking-widest">Connect</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">GitHub</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">Kaggle</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">Twitter</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-primary font-bold text-label-sm uppercase tracking-widest">Navigation</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">Home</a>
+<a class="text-primary transition-colors text-body-md" href="#">Projects</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">About</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-md" href="#">Contact</a>
+</div>
+</div>
+</footer>
+<script>
+        function filterProjects(category) {
+            const cards = document.querySelectorAll('.project-card');
+            const buttons = document.querySelectorAll('.filter-chip');
+            
+            // Update active state for buttons
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+                if(btn.innerText.toLowerCase().includes(category) || (category === 'all' && btn.innerText.toLowerCase().includes('all'))) {
+                    btn.classList.add('active');
+                }
+            });
+
+            // Filter cards with fade effect
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'scale(0.95)';
+                
+                setTimeout(() => {
+                    const cardCategories = card.getAttribute('data-category');
+                    if (category === 'all' || cardCategories.includes(category)) {
+                        card.classList.remove('hidden');
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'scale(1)';
+                        }, 50);
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                }, 300);
+            });
+        }
+
+        // Initialize micro-interactions
+        document.querySelectorAll('.glass-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>
